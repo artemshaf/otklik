@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ru" data-desktop="__DESKTOP__">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="panel-token" content="__TOKEN__" />
+    <title>Отклик</title>
+    <link rel="stylesheet" href="/panel.css" />
+  </head>
+  <body>
+    <aside id="rail">
+      <header>
+        <svg viewBox="0 0 42 42" width="38" height="38">
+          <rect width="42" height="42" rx="13" fill="#087868" />
+          <path d="M7 20 34 8 24 35 19 24Z" fill="#fff" />
+          <path d="M19 24 34 8 16 22Z" fill="#68d9b8" /></svg
+        >Отклик
+      </header>
+      <button id="quick">Быстрый старт</button>
+      <div class="caption">Профили <span id="count"></span></div>
+      <div id="profiles"></div>
+      <button id="newProfile">＋ Новый профиль</button>
+      <div class="bottom">
+        <button id="theme"></button><button id="help">Как начать</button>
+      </div>
+    </aside>
+    <main>
+      <div class="top">
+        <div>
+          <div class="breadcrumb">
+            <button id="menu">Профили</button><span> / </span
+            ><span id="slug"></span>
+          </div>
+          <h1 id="title"></h1>
+        </div>
+        <div class="actions">
+          <span id="note" role="status"></span
+          ><button id="reset" hidden>Отменить</button
+          ><button id="save">Сохранить</button>
+        </div>
+      </div>
+      <div id="alert" hidden role="alert"></div>
+      <div class="layout">
+        <section>
+          <nav></nav>
+          <div id="form"></div>
+        </section>
+        <div class="right">
+          <article class="launch">
+            <div class="hero">
+              <svg
+                viewBox="0 0 320 100"
+                preserveAspectRatio="xMaxYMid slice"
+                aria-hidden="true"
+              >
+                <path
+                  d="M-5 98C60 45 131 111 195 63S273 17 330 27V110H-5"
+                  fill="#ffffff"
+                  opacity=".065"
+                />
+                <path
+                  d="M92 101 C135 70 160 85 194 83 S271 41 331 50V110H92"
+                  fill="#ffffff"
+                  opacity=".09"
+                />
+                <path
+                  d="M100 97C154 62 206 90 200 59S154 70 201 70Q230 70 258 39"
+                  stroke="#a3e8cd"
+                  stroke-width="1.5"
+                  stroke-dasharray="4 5"
+                  fill="none"
+                />
+                <g transform="translate(245 10) rotate(7 28 30)">
+                  <path d="M0 26 58 2 38 58 26 34Z" fill="white" />
+                  <path fill="#80e4c2" d="M26 34 58 2 18 31 18 49Z" />
+                  <path fill="#37ae96" d="M18 49 26 34 31 44Z" />
+                </g>
+              </svg>
+              <div id="limitCaption">Лимит на резюме</div>
+              <strong id="limit"></strong>
+            </div>
+            <div class="body">
+              <div id="summary"></div>
+              <div id="warnings"></div>
+              <button id="send" class="primary">Запустить рассылку</button>
+              <button id="preview">Проверить без отправки</button>
+              <button id="arm" hidden class="primary">
+                Включить расписание
+              </button>
+              <button id="drafts" hidden>Проверить чаты без отправки</button>
+              <button id="timerSettings" hidden>Настроить чаты</button>
+              <button id="stop" hidden>Остановить</button>
+              <small id="hint"></small>
+            </div>
+          </article>
+          <div id="timers"></div>
+          <article class="journal">
+            <div class="row">
+              <h3>Журнал</h3>
+              <button id="expand" aria-label="Развернуть журнал"></button>
+            </div>
+            <div id="status"></div>
+            <pre id="log"></pre>
+          </article>
+        </div>
+      </div>
+    </main>
+    <dialog id="modal">
+      <h2 id="modalTitle"></h2>
+      <div id="description"></div>
+      <div class="actions">
+        <button id="cancel">Отмена</button
+        ><button id="accept" class="primary">Продолжить</button>
+      </div>
+    </dialog>
+    <dialog id="prompt">
+      <form id="answer">
+        <h2 id="question"></h2>
+        <img id="promptImage" class="prompt-image" alt="Капча" hidden />
+        <input id="response" autocomplete="off" required />
+        <div class="actions">
+          <button type="button" id="abort">Остановить</button
+          ><button class="primary">Продолжить</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="history">
+      <div class="row">
+        <h2>Журнал запуска</h2>
+        <button id="closeLog">Закрыть</button>
+      </div>
+      <pre id="fullLog"></pre>
+    </dialog>
+    <script src="/panel.js"></script>
+  </body>
+</html>

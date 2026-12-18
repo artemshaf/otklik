@@ -1,0 +1,52 @@
+[project]
+name = "hh-applicant-tool"
+version = "2.6.9"
+description = "HH-Applicant-Tool: An automation utility for HeadHunter (hh.ru) designed to streamline the job search process by auto-applying to relevant vacancies and periodically refreshing resumes to stay at the top of recruiter searches."
+readme = "README.md"
+requires-python = ">=3.12,<4.0"
+authors = [
+  { name = "Sergey M" },
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: End Users/Desktop",
+  "License :: Other/Proprietary License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Office/Business",
+  "Topic :: Utilities",
+]
+dependencies = [
+  "brotli>=1.2.0,<2.0.0",
+  "cryptography>=50.0.2,<51.0.0",
+  "pillow>=12.3.0,<13.0.0",
+  "platformdirs>=4.14.9",
+  "requests[socks]>=2.32.3,<3.0.0",
+  "tomli-w>=1.2.0,<2.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/s3rgeym/hh-applicant-tool"
+Repository = "https://github.com/s3rgeym/hh-applicant-tool"
+
+[project.scripts]
+hh-applicant-tool = "hh_applicant_tool.main:main"
+
+[dependency-groups]
+dev = [
+  "basedpyright>=1.36.1,<2.0.0",
+  "isort>=5.12.0,<6.0.0",
+  "pylint>=2.16.4,<3.0.0",
+  "pytest>=7.2.2,<8.0.0",
+  "ruff>=0.14.9,<0.15.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.9.0,<0.14.0"]
+build-backend = "uv_build"
