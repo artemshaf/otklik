@@ -1162,7 +1162,7 @@ function loginDialog(wizard) {
       const label = el(description, "label", "HAR-файл (.har)");
       const input = el(label, "input");
       input.type = "file";
-      input.accept = ".har,application/json,.json";
+      // macOS WKWebView grays out .har when accept is set (no standard UTI).
       input.onchange = () => {
         harFile = input.files && input.files[0];
         accept.disabled = !harFile;
